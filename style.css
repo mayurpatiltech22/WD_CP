@@ -1,0 +1,690 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    min-height: 100vh;
+    background: 
+        linear-gradient(rgba(0,0,0,0.35), rgba(0,0,0,0.35));
+        
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color: #fff;
+}
+
+/* ================= NAVBAR ================= */
+.navbar {
+    background: linear-gradient(90deg, #ff512f, #dd2476);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px 50px;
+}
+
+.navbar-brand {
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.nav-link {
+    color: #fff !important;
+    font-weight: 500;
+}
+
+.nav-link:hover {
+    text-decoration: underline;
+}
+
+/* ================= HERO ================= */
+.hero {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #ff512fbf, rgba(221,36,118,0.75)),
+
+        url("india-gate.jpg");
+     
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.hero h1 {
+    font-size: 3.2rem;
+    font-weight: 700;
+}
+
+.hero p {
+    font-size: 1.3rem;
+    margin-top: 10px;
+}
+section {
+    background: rgba(255,255,255,0.92);
+    color: #222;
+    border-radius: 15px;
+    padding: 30px;
+}
+/* ================= SECTION HEADINGS ================= */
+section h2 {
+    font-weight: 700;
+    background: linear-gradient(90deg, #ff512f, #dd2476);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* ================= CARDS ================= */
+.card {
+    border: none;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+    transition: all 0.4s ease;
+    height: 100%;
+    background: linear-gradient(135deg, #ffffff, #f9f9f9);
+}
+
+.card img {
+    height: 220px;
+    object-fit: cover;
+}
+
+.card-body {
+    background: linear-gradient(135deg, #fdfbfb, #ebedee);
+}
+
+.card-body h5 {
+    font-weight: 600;
+    color: #dd2476;
+}
+
+.card:hover {
+    transform: translateY(-12px) scale(1.02);
+    box-shadow: 0 25px 45px rgba(221,36,118,0.35);
+}
+
+/* ================= EVENTS ================= */
+.list-group-item {
+    font-size: 1rem;
+    border-left: 6px solid #ff512f;
+    margin-bottom: 8px;
+    border-radius: 8px;
+    background: linear-gradient(90deg, #fff, #ffe6ec);
+    transition: all 0.3s ease;
+}
+
+.list-group-item:hover {
+    transform: translateX(6px);
+    background: linear-gradient(90deg, #ffe6ec, #ffd1dc);
+}
+
+/* ================= LOGIN ================= */
+#login input {
+    border-radius: 10px;
+    border: 2px solid #ff512f;
+}
+
+#login button {
+    border-radius: 10px;
+    font-weight: 600;
+    background: linear-gradient(90deg, #ff512f, #dd2476);
+    border: none;
+}
+
+#login button:hover {
+    opacity: 0.9;
+}
+
+/* ================= ADMIN PANEL ================= */
+#adminPanel {
+    animation: fadeIn 0.6s ease-in-out;
+}
+
+#adminPanel button {
+    background: linear-gradient(90deg, #11998e, #38ef7d);
+    border: none;
+    font-weight: 600;
+}
+
+/* ================= FOOTER ================= */
+/* ================= GOVERNMENT FOOTER ================= */
+
+.gov-footer {
+  background: #6d1b2b;
+  color: #f5f5f5;
+}
+
+.footer-brand h5 {
+  margin: 0;
+  font-weight: 600;
+}
+
+.footer-brand p {
+  margin: 0;
+  font-size: 0.85rem;
+  color: #e0c7cc;
+}
+
+.footer-logo {
+  width: 55px;
+  height: 55px;
+  background: linear-gradient(135deg, #ff9800, #ff5722);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 22px;
+  color: white;
+}
+
+.footer-text {
+  font-size: 0.9rem;
+  line-height: 1.6;
+  color: #f0dede;
+}
+
+.footer-title {
+  color: #ffb74d;
+  margin-bottom: 12px;
+  font-weight: 600;
+}
+
+.footer-links {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links li {
+  font-size: 0.9rem;
+  margin-bottom: 8px;
+  cursor: pointer;
+  color: #f5e6e8;
+}
+
+.footer-links li:hover {
+  text-decoration: underline;
+}
+
+.social-icons span {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  background: #8b2635;
+  border-radius: 50%;
+  margin-right: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.social-icons span:hover {
+  background: #ff9800;
+}
+
+.contact-item {
+  font-size: 0.9rem;
+  color: #f5e6e8;
+  margin-bottom: 10px;
+}
+
+/* Bottom bar */
+.footer-bottom {
+  background: #5a1623;
+  font-size: 0.85rem;
+  color: #f0dede;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .footer-brand {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+
+/* ================= UTILITY ================= */
+.hidden {
+    display: none;
+}
+
+/* ================= ANIMATIONS ================= */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 2.4rem;
+    }
+    .hero p {
+        font-size: 1.1rem;
+    }
+}
+/* ================= COMMON CONTENT STYLING ================= */
+
+section p {
+  font-size: 0.95rem;
+  line-height: 1.7;
+  color: #333;
+}
+
+section h5 {
+  margin-top: 25px;
+  margin-bottom: 10px;
+  font-weight: 600;
+  color: #6d1b2b;
+}
+
+/* ================= LISTS (Events, Contact, Admin) ================= */
+
+section ul {
+  padding-left: 18px;
+}
+
+section ul li {
+  margin-bottom: 8px;
+  font-size: 0.95rem;
+}
+
+/* ================= EVENTS PAGE ================= */
+
+.list-group-item {
+  background: linear-gradient(90deg, #fff5f5, #ffeaea);
+  border-left: 6px solid #ff9800;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  font-size: 0.95rem;
+  transition: all 0.3s ease;
+}
+
+.list-group-item b {
+  color: #6d1b2b;
+}
+
+.list-group-item:hover {
+  transform: translateX(6px);
+  background: linear-gradient(90deg, #ffeaea, #ffd6d6);
+}
+
+/* ================= HOME PAGE (Vision / Mission / Values) ================= */
+
+section .col-md-4 h5 {
+  color: #8b2635;
+}
+
+section .col-md-4 p {
+  font-size: 0.9rem;
+  color: #444;
+}
+
+/* ================= GALLERY PAGE ================= */
+
+.gallery-category {
+  font-size: 0.95rem;
+  background: #fff;
+  padding: 12px;
+  border-radius: 8px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* ================= CONTACT PAGE ================= */
+
+input, textarea {
+  border-radius: 10px !important;
+  border: 2px solid #e0e0e0;
+}
+
+input:focus, textarea:focus {
+  border-color: #ff9800;
+  box-shadow: 0 0 0 0.2rem rgba(255,152,0,0.2);
+}
+
+button {
+  font-weight: 600;
+}
+
+/* ================= ADMIN PAGE ================= */
+
+#adminPanel ul li {
+  background: #fdf2f4;
+  border-left: 5px solid #8b2635;
+  margin-bottom: 8px;
+  padding: 10px;
+  border-radius: 6px;
+}
+
+/* ================= SECTION BOX EFFECT ================= */
+
+section.container {
+  background: rgba(255,255,255,0.95);
+  padding: 35px;
+  border-radius: 18px;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.12);
+  margin-bottom: 50px;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 768px) {
+  section.container {
+    padding: 20px;
+  }
+
+  section h2 {
+    font-size: 1.6rem;
+  }
+
+  section h5 {
+    font-size: 1.1rem;
+  }
+}
+/* ================= ADMIN PAGE STYLING ================= */
+
+/* Main admin section */
+body section.container.my-5 {
+  background: rgba(255, 255, 255, 0.96);
+  padding: 40px;
+  border-radius: 18px;
+  box-shadow: 0 18px 35px rgba(0,0,0,0.15);
+  max-width: 850px;
+}
+
+/* Heading */
+body section.container.my-5 h2 {
+  color: #6d1b2b;
+  font-weight: 700;
+}
+
+/* Description text */
+body section.container.my-5 p {
+  color: #444;
+  font-size: 0.95rem;
+}
+
+/* Input field */
+#newEvent {
+  border-radius: 10px;
+  border: 2px solid #e0e0e0;
+  padding: 12px;
+}
+
+#newEvent:focus {
+  border-color: #ff9800;
+  box-shadow: 0 0 0 0.2rem rgba(255,152,0,0.25);
+}
+
+/* Add button */
+body section.container.my-5 button {
+  background: linear-gradient(90deg, #11998e, #38ef7d);
+  border: none;
+  border-radius: 10px;
+  font-weight: 600;
+}
+
+/* Event list */
+#eventList li {
+  background: #fdf2f4;
+  border-left: 5px solid #8b2635;
+  margin-bottom: 10px;
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-size: 0.9rem;
+}
+/* ================= CONTACT PAGE STYLING ================= */
+
+/* Intro content box */
+#cont {
+  background: rgba(255,255,255,0.95);
+  padding: 30px;
+  margin: 30px auto;
+  border-radius: 18px;
+  max-width: 1000px;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.12);
+}
+
+#cont h5 {
+  color: #6d1b2b;
+  font-weight: 600;
+  margin-top: 20px;
+}
+
+#cont p, 
+#cont ul li {
+  font-size: 0.95rem;
+  color: #444;
+}
+
+/* Main contact section */
+body section.container.my-5 {
+  background: rgba(255,255,255,0.96);
+  padding: 40px;
+  border-radius: 18px;
+  box-shadow: 0 18px 35px rgba(0,0,0,0.15);
+  max-width: 1000px;
+}
+
+/* Contact headings */
+body section.container.my-5 h2 {
+  color: #6d1b2b;
+  font-weight: 700;
+}
+
+body section.container.my-5 h5 {
+  color: #8b2635;
+  font-weight: 600;
+}
+
+/* Form inputs */
+body section.container.my-5 input,
+body section.container.my-5 textarea {
+  border-radius: 10px;
+  border: 2px solid #e0e0e0;
+}
+
+body section.container.my-5 input:focus,
+body section.container.my-5 textarea:focus {
+  border-color: #ff9800;
+  box-shadow: 0 0 0 0.2rem rgba(255,152,0,0.25);
+}
+
+/* Submit button */
+body section.container.my-5 button {
+  background: linear-gradient(90deg, #ff512f, #dd2476);
+  border: none;
+  border-radius: 10px;
+  font-weight: 600;
+}
+/* ================= HORIZONTAL NAVBAR ================= */
+
+.horizontal-nav {
+  background: linear-gradient(90deg, #ff512f, #dd2476);
+  padding: 18px 0;
+}
+
+.nav-inner {
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Logo */
+.nav-logo {
+  margin: 0;
+  color: #fff;
+  font-weight: 700;
+}
+
+/* Nav Links */
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 28px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links li {
+  position: relative;
+}
+
+/* Small white dot under each link */
+.nav-links li::after {
+  content: "•";
+  color: #fff;
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: -14px;
+  font-size: 14px;
+  opacity: 0.8;
+}
+
+/* Links */
+.nav-links a {
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 500;
+  
+  transition: all 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #ffe0b2;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 768px) {
+  .nav-inner {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 18px;
+  }
+
+  .nav-links li::after {
+    display: none;
+  }
+}
+/* ===== SCHEMES ===== */
+
+.schemes-section {
+  background: #fffaf5;
+  padding: 50px 20px;
+}
+
+.schemes-hero {
+  text-align: center;
+  background: linear-gradient(90deg, #6d1b2b, #c45a1a);
+  color: #fff;
+  padding: 60px 20px;
+  border-radius: 16px;
+  margin-bottom: 40px;
+}
+
+.schemes-hero .tag {
+  color: orange;
+  font-weight: bold;
+}
+
+.scheme-card {
+  background: #fff;
+  padding: 25px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  margin-bottom: 25px;
+}
+
+.badge {
+  background: #ffe6c7;
+  color: #ff7a00;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+}
+
+.welfare { background: #e0f7fa; color: #00796b; }
+.fellowship { background: #ede7f6; color: #512da8; }
+
+.scheme-info {
+  display: flex;
+  gap: 30px;
+  margin: 15px 0;
+}
+
+.scheme-actions {
+  display: flex;
+  gap: 15px;
+}
+
+.apply-btn {
+  flex: 1;
+  background: orange;
+  color: #fff;
+  border: none;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+.guide-btn {
+  background: #f5f5f5;
+  border: none;
+  padding: 10px;
+  border-radius: 8px;
+}
+/* Apply Form Styling */
+.apply-box {
+  max-width: 500px;
+  background: rgba(255, 255, 255, 0.9);
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+/* Guidelines */
+body {
+  background: #f8f9fa;
+}
+
+.guidelines-box {
+  max-width: 700px;
+  margin: auto;
+  background: #ffffff;
+  padding: 35px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+.guidelines-list li {
+  margin-bottom: 12px;
+  font-size: 16px;
+}

@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Admin Panel</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<link href="https://cdn.jsdelivr.net/npmbootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+    /* ===== CENTER ADMIN PANEL CARD ===== */
+
+body {
+  background: #b3b3b3; /* same grey background as screenshot */
+}
+
+/* Center the admin container */
+body section.container.my-5 {
+  margin-left: auto;
+  margin-right: auto;
+  display: block;
+}
+
+/* Optional: make it visually balanced */
+@media (min-width: 992px) {
+  body section.container.my-5 {
+    max-width: 1100px;   /* controls width */
+  }
+}
+/* ================= GOVERNMENT FOOTER ================= */
+
+.gov-footer {
+  background: #6d1b2b;
+  color: #fff;
+  margin-top: 80px;
+}
+
+.footer-main {
+  padding: 60px 40px;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1.2fr;
+  gap: 40px;
+}
+
+/* Brand */
+.footer-brand {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+
+.footer-logo {
+  width: 55px;
+  height: 55px;
+  background: linear-gradient(135deg, #ff9800, #ff5722);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.footer-brand h5 {
+  margin: 0;
+}
+
+.footer-brand p {
+  margin: 0;
+  font-size: 0.85rem;
+  opacity: 0.85;
+}
+
+.footer-desc {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+/* Social Icons */
+.footer-social span {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  background: #7d2433;
+  border-radius: 50%;
+  margin-right: 8px;
+  cursor: pointer;
+}
+
+/* Links */
+.footer-col h6 {
+  color: #ffb74d;
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+.footer-col ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-col ul li {
+  margin-bottom: 8px;
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+
+.footer-col ul li:hover {
+  text-decoration: underline;
+}
+
+/* Bottom Bar */
+.footer-bottom {
+  background: #5a1623;
+  text-align: center;
+  padding: 15px;
+  font-size: 0.85rem;
+}
+
+.footer-bottom span {
+  display: block;
+  margin-top: 5px;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 768px) {
+  .footer-container {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+}
+
+</style>
+</head>
+<body>
+<nav class="horizontal-nav">
+  <div class="nav-inner">
+    <h3 class="nav-logo">Ministry of Culture</h3>
+
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li class="nav-item"><a class="nav-link" href="Schemes.html">schemes</a></li>
+      <li><a href="heritage.html">Heritage</a></li>
+      <li><a href="events.html">Events</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="login.html">Login</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+<br>
+
+<section class="container my-5">
+<h2 class="text-center mb-3">Admin Control Panel</h2>
+
+<p class="text-center mb-4">
+  This panel allows administrators to add new cultural events,
+  update schemes, and manage public information displayed on the website.
+</p>
+
+<input id="newEvent" class="form-control" placeholder="Enter new cultural event or scheme">
+<button class="btn btn-success mt-2" onclick="addEvent()">Add Event</button>
+
+<ul id="eventList" class="list-group mt-3"></ul>
+</section>
+
+<script src="script.js"></script>
+<footer class="gov-footer">
+  <div class="footer-main">
+    <div class="footer-container">
+
+      <!-- Column 1 -->
+      <div class="footer-col">
+        <div class="footer-brand">
+          <div class="footer-logo">भा</div>
+          <div>
+            <h5>Ministry of Culture</h5>
+            <p>Government of India</p>
+          </div>
+        </div>
+
+        <p class="footer-desc">
+          Dedicated to preserving, promoting, and celebrating India’s rich cultural
+          heritage through various programs, initiatives, and institutions.
+        </p>
+
+        <div class="footer-social">
+          <span>f</span>
+          <span>🔔</span>
+          <span>📷</span>
+          <span>▶</span>
+        </div>
+      </div>
+
+      <!-- Column 2 -->
+      <div class="footer-col">
+        <h6>Quick Links</h6>
+        <ul>
+          <li>About Us</li>
+          <li>Heritage Sites</li>
+          <li>Museums</li>
+          <li>Performing Arts</li>
+          <li>Events</li>
+          <li>Gallery</li>
+          <li>Schemes</li>
+          <li>Contact Us</li>
+        </ul>
+      </div>
+
+      <!-- Column 3 -->
+      <div class="footer-col">
+        <h6>Important Links</h6>
+        <ul>
+          <li>RTI</li>
+          <li>Tenders</li>
+          <li>Careers</li>
+          <li>News & Updates</li>
+          <li>Organizations</li>
+          <li>Archives</li>
+          <li>Libraries</li>
+          <li>Sitemap</li>
+        </ul>
+      </div>
+
+      <!-- Column 4 -->
+      <div class="footer-col">
+        <h6>Contact Us</h6>
+        <p>📍 Shastri Bhawan, Dr. Rajendra Prasad Road,<br>New Delhi – 110001, India</p>
+        <p>📞 +91-11-23383436</p>
+        <p>✉ secy.culture@gov.in</p>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Bottom Bar -->
+  <div class="footer-bottom">
+    © 2024 Ministry of Culture, Government of India. All Rights Reserved.<br>
+    <span>Privacy Policy | Terms of Use | Disclaimer</span>
+  </div>
+</footer>
+
+</body>
+</html>
